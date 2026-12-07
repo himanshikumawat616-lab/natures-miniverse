@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazing Facts - Nature's Miniverse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌿 Nature's Miniverse</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="butterflies.html">Butterflies</a>
+            <a href="insects.html">Insects</a>
+            <a href="lifecycle.html">Life Cycle</a>
+            <a href="facts.html">Facts</a>
+        </nav>
+    </header>
+
+    <section id="facts" class="content-section">
+        <h2>✨ Amazing Facts & Unique Abilities</h2>
+        <p class="section-intro">Discover the hidden superpowers and fascinating secrets of tiny creatures.</p>
+
+        <div class="facts-container" id="facts-grid">
+            <div class="fact-box">
+                <span class="fact-tag">Unique Ability</span>
+                <h3>Taste with Feet</h3>
+                <p>Butterflies have taste sensors on their feet to instantly check if a leaf is safe for laying eggs.</p>
+            </div>
+
+            <div class="fact-box">
+                <span class="fact-tag">Interesting Fact</span>
+                <h3>Ancient Sky Rulers</h3>
+                <p>Dragonflies have existed on Earth for over 300 million years—long before dinosaurs walked the planet!</p>
+            </div>
+
+            <div class="fact-box">
+                <span class="fact-tag">Unique Ability</span>
+                <h3>Superhuman Strength</h3>
+                <p>Rhinoceros beetles and ants can lift objects 50 to 850 times heavier than their own body weight.</p>
+            </div>
+
+            <div class="fact-box extra-fact hidden">
+                <span class="fact-tag">Unique Ability</span>
+                <h3>360-Degree Vision</h3>
+                <p>Dragonflies have huge compound eyes with nearly 30,000 lenses, letting them see in almost every direction at once.</p>
+            </div>
+
+            <div class="fact-box extra-fact hidden">
+                <span class="fact-tag">Interesting Fact</span>
+                <h3>Cold-Light Glow</h3>
+                <p>Fireflies produce light with almost zero heat wasted—making them the most efficient light bulbs in nature.</p>
+            </div>
+
+            <div class="fact-box extra-fact hidden">
+                <span class="fact-tag">Unique Ability</span>
+                <h3>Sun-Compass Navigation</h3>
+                <p>Monarch butterflies use an internal biological clock and the sun's position to navigate thousands of miles.</p>
+            </div>
+        </div>
+
+        <button id="show-more-btn" class="facts-btn" onclick="toggleFacts()">Show More Facts</button>
+    </section>
+
+<section class="content-section">
+    <h2>💬 Share Your Feedback</h2>
+    <p class="section-intro">We would love to hear your thoughts about Nature's Miniverse.</p>
+
+    <form id="feedback-form">
+        <label for="visitor-name">Your Name:</label>
+        <input type="text" id="visitor-name" name="name" placeholder="Enter your name" required>
+
+        <label for="visitor-email">Your Email:</label>
+        <input type="email" id="visitor-email" name="email" placeholder="Enter your email" required>
+
+        <label for="visitor-feedback">Your Feedback:</label>
+        <textarea id="visitor-feedback" name="feedback" placeholder="Write your feedback here..." required minlength="10"></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+
+    <p id="form-message"></p>
+</section>
+
+
+    <footer>
+        <p>🌿 Nature's Miniverse — Celebrating the Tiny Wonders of Our World</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
